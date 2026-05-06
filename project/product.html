@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - BIG SHOPPING CENTAR</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/product.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">BIG SHOPPING CENTAR</div>
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="product.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="sale.html" class="sale">Sale!</a></li>
+            </ul>
+            <div class="nav-right">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search">
+                </div>
+                <a href="checkout.html" class="icon" id="cart-icon" onclick="openCart()">🛒</a>
+                <a href="login.html" class="icon">👤</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="breadcrumbs">
+        <a href="home.html">Home</a> > <a href="product.html">Shop</a> > View All
+    </div>
+
+    <div class="container">
+        <aside class="filters">
+            <h3>Filters</h3>
+            
+            <div class="filter-section">
+                <h4>Price <span>></span></h4>
+            </div>
+
+            <div class="filter-section">
+                <h4>Brand <span>v</span></h4>
+                <div class="filter-option">
+                    <input type="checkbox" id="zara" checked>
+                    <label for="zara">Zara</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="hm">
+                    <label for="hm">H&M</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="bershka">
+                    <label for="bershka">BERSHKA</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="koton">
+                    <label for="koton">KOTON</label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h4>Categories <span>v</span></h4>
+                <div class="filter-option">
+                    <input type="checkbox" id="fleece">
+                    <label for="fleece">Fleece</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="sweaters">
+                    <label for="sweaters">Sweaters</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="shirts">
+                    <label for="shirts">Shirts</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="tshirts">
+                    <label for="tshirts">T-Shirts</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="all" checked>
+                    <label for="all">All Items</label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h4>Collection <span>v</span></h4>
+                <div class="filter-option">
+                    <input type="checkbox" id="spring">
+                    <label for="spring">Spring/Summer</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="autumn">
+                    <label for="autumn">Autumn/Winter</label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h4>Colors <span>></span></h4>
+            </div>
+
+            <div class="filter-section">
+                <h4>Other <span>></span></h4>
+            </div>
+
+            <button class="apply-btn">Apply Filters</button>
+        </aside>
+
+        <main class="products-section">
+            <div class="products-header">
+                <h1>View All Products</h1>
+            </div>
+
+            <div class="products-info">
+                <span>Showing 13-24 of 312 Products</span>
+                <div class="products-info-right">
+                    <div class="view-icons">
+                        <span>☐</span>
+                        <span>☐</span>
+                        <span>☰</span>
+                    </div>
+                    <select>
+                        <option>Sort by: Most Popular</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400" alt="Blazer" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Blazer</div>
+                        <div class="product-price">$95</div>
+                        <button class="add-to-cart" data-price="95" onclick="dodajNaIznos(95)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=400" alt="Elegant A-line trousers" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Elegant A-line trousers</div>
+                        <div class="product-price">$72</div>
+                        <button class="add-to-cart" data-price="72" onclick="dodajNaIznos(72)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=400" alt="Midi Coat" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Midi Coat</div>
+                        <div class="product-price">$105</div>
+                        <button class="add-to-cart" data-price="105" onclick="dodajNaIznos(105)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <span class="badge">SALE</span>
+                    <div class="discount-badge">-10%</div>
+                    <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=400" alt="Wool Blazer" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Wool Blazer</div>
+                        <div class="product-price">$50 <span class="old-price">$55</span></div>
+                        <button class="add-to-cart" data-price="50" onclick="dodajNaIznos(50)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <span class="badge">SALE</span>
+                    <div class="discount-badge">-10%</div>
+                    <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400" alt="Retro Jeans" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Retro Jeans</div>
+                        <div class="product-price">$70 <span class="old-price">$77</span></div>
+                        <button class="add-to-cart" data-price="70" onclick="dodajNaIznos(70)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1578932750294-f5075e85f44a?w=400" alt="Belted Coat" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Belted Coat</div>
+                        <div class="product-price">$95</div>
+                        <button class="add-to-cart" data-price="95" onclick="dodajNaIznos(95)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=400" alt="Chunky Knit Sweater" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Chunky Knit Sweater</div>
+                        <div class="product-price">$55</div>
+                        <button class="add-to-cart" data-price="55" onclick="dodajNaIznos(55)">Add to Cart</button>
+                    </div>
+                </div>
+
+       
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=400" alt="Denim Shirt" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Denim Shirt</div>
+                        <div class="product-price">$34</div>
+                        <button class="add-to-cart" data-price="34" onclick="dodajNaIznos(34)">Add to Cart</button>
+                    </div>
+                </div>
+
+        
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400" alt="Elegant Trousers" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Elegant Trousers</div>
+                        <div class="product-price">$28</div>
+                        <button class="add-to-cart" data-price="28" onclick="dodajNaIznos(28)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400" alt="High Waist Trousers" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">High Waist Trousers</div>
+                        <div class="product-price">$30</div>
+                        <button class="add-to-cart" data-price="30" onclick="dodajNaIznos(30)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1588359348347-9bc6cbbb689e?w=400" alt="Mesh Sleeve Blouse" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Mesh Sleeve Blouse</div>
+                        <div class="product-price">$32</div>
+                        <button class="add-to-cart" data-price="32" onclick="dodajNaIznos(32)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="badge">SALE</span>
+                    <div class="discount-badge">-10%</div>
+                    <img src="https://images.unsplash.com/photo-1600091166971-7f9faad6c1e2?w=400" alt="Knit Sweater Vest" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Knit Sweater Vest</div>
+                        <div class="product-price">$60 <span class="old-price">$66</span></div>
+                        <button class="add-to-cart" data-price="60" onclick="dodajNaIznos(60)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pagination">
+                <button>Back</button>
+                <button>1</button>
+                <button class="active">2</button>
+                <button>...</button>
+                <button>9</button>
+                <button>10</button>
+                <button>Next</button>
+            </div>
+        </main>
+    </div>
+
+
+    <section class="inventory-section">
+        <div class="inventory-container">
+
+         
+            <div class="inventory-block">
+                <h2 class="inventory-title">📦 Inventory – All Products</h2>
+                <p class="inventory-subtitle">Pregled svih proizvoda na lageru sa cenama i količinama.</p>
+                <div class="inventory-table-wrapper">
+                    <table class="inventory-table" id="all-products-table">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Product Name</th>
+                                <th>Price (USD)</th>
+                                <th>Qty</th>
+                                <th>Value (USD)</th>
+                            </tr>
+                        </thead>
+                        <tbody id="all-products-body">
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="4"><strong>Ukupna vrednost lagera:</strong></td>
+                                <td id="total-stock-value"><strong>–</strong></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+                <button class="inventory-btn" onclick="displayAllProducts()">🔄 Prikaži proizvode i izračunaj vrednost lagera</button>
+            </div>
+            <div class="inventory-block">
+                <h2 class="inventory-title">⚠️ Low Stock – Products (qty &lt; 10)</h2>
+                <p class="inventory-subtitle">Proizvodi kojima ponestaje zaliha – potrebno dopuniti lager.</p>
+                <div class="inventory-table-wrapper">
+                    <table class="inventory-table" id="low-stock-table">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Product Name</th>
+                                <th>Price (USD)</th>
+                                <th>Qty</th>
+                            </tr>
+                        </thead>
+                        <tbody id="low-stock-body">
+                        </tbody>
+                    </table>
+                </div>
+                <button class="inventory-btn btn-warning" onclick="displayLowStock()">⚠️ Prikaži Low Stock proizvode</button>
+            </div>
+
+            <div class="inventory-block">
+                <h2 class="inventory-title">🔍 Search Products by Name</h2>
+                <p class="inventory-subtitle">Pretraga je case-insensitive – možete koristiti mala ili velika slova.</p>
+                <div class="search-product-row">
+                    <input type="text" id="search-product-input" class="search-product-input" placeholder="Unesite naziv proizvoda (npr. Blazer)...">
+                    <button class="inventory-btn btn-search" onclick="searchProduct()">🔍 Pretraži</button>
+                </div>
+                <div id="search-result" class="search-result">
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <h2>STAY UP TO DATE ABOUT<br>OUR BEST OFFERS!</h2>
+        <div class="newsletter-form">
+            <input type="email" placeholder="Enter your email address...">
+            <button>Subscribe to Newsletter</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>SHOP</h3>
+                <ul>
+                    <li><a href="#">Dresses</a></li>
+                    <li><a href="#">Jackets</a></li>
+                    <li><a href="#">Skirts</a></li>
+                    <li><a href="#">Shoes & Bags</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                    <li><a href="sale.html">Sales & Offers</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>INFORMATION</h3>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#">Terms and Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Delivery and Return</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>CUSTOMER SUPPORT</h3>
+                <ul>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Help</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>Designed and developed by: <strong>Bozovic Uros</strong></div>
+            <div class="social-icons">
+                <a href="#">f</a>
+                <a href="#">📷</a>
+                <a href="#">🎵</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

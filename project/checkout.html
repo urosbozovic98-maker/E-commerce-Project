@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - BIG SHOPPING CENTAR</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">BIG SHOPPING CENTAR</div>
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="product.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="sale.html" class="sale">Sale!</a></li>
+            </ul>
+            <div class="nav-right">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search">
+                </div>
+                <a href="checkout.html" class="icon" id="cart-icon" onclick="openCart()">🛒</a>
+                <a href="login.html" class="icon">👤</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="breadcrumbs">
+        <a href="home.html">Home</a> > Cart > <strong>Checkout</strong>
+    </div>
+
+    <h1 class="main-title">Checkout</h1>
+    <div class="checkout-container">
+        <main class="checkout-form">
+            <section class="form-group-container">
+                <h2>Shipping Information</h2>
+                <div class="card-box">
+                    <div class="row">
+                        <div class="col">
+                            <label>First Name</label>
+                            <input type="text">
+                        </div>
+                        <div class="col">
+                            <label>Last Name</label>
+                            <input type="text">
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col">
+                            <label>Address</label>
+                            <input type="text">
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col">
+                            <label>Apartment, suite, etc.</label>
+                            <input type="text">
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col">
+                            <label>Country</label>
+                            <select>
+                                <option value="">Select country</option>
+                            </select>
+                        </div>
+                        <div class="col">
+                            <label>City</label>
+                            <select>
+                                <option value="">Select city</option>
+                            </select>
+                        </div>
+                        <div class="col">
+                            <label>Zipcode</label>
+                            <select>
+                                <option value="">Select zipcode</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="checkbox-row">
+                        <input type="checkbox" id="save-info">
+                        <label for="save-info">Save contact information</label>
+                    </div>
+                </div>
+            </section>
+
+            <section class="form-group-container">
+                <h2>Payment Information</h2>
+                <div class="card-box">
+                    <div class="payment-tabs">
+                        <button class="pay-tab active">PayPal</button>
+                        <button class="pay-tab">Cash</button>
+                    </div>
+                    <div class="row">
+                        <div class="col">
+                            <label>Cardholder Name</label>
+                            <input type="text">
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col">
+                            <label>Card Number</label>
+                            <input type="text">
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col">
+                            <label>Month</label>
+                            <select>
+                                <option value="">Select month</option>
+                            </select>
+                        </div>
+                        <div class="col">
+                            <label>Year</label>
+                            <select>
+                                <option value="">Select year</option>
+                            </select>
+                        </div>
+                        <div class="col">
+                            <label>CVC</label>
+                            <input type="text">
+                        </div>
+                    </div>
+                    <button class="pay-btn">Pay</button>
+                </div>
+            </section>
+        </main>
+
+        <aside class="cart-review">
+            <h2>Review your Cart</h2>
+            <div class="card-box">
+                <div class="cart-item">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=100" alt="Blazer">
+                    <div class="item-details">
+                        <p class="item-name">Blazer</p>
+                        <p class="item-meta">Size: S</p>
+                        <div class="qty-picker">
+                            <span>-</span> 1 <span>+</span>
+                        </div>
+                    </div>
+                    <div class="item-price">$95</div>
+                </div>
+                <div class="cart-item">
+                    <img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=100" alt="Sweater">
+                    <div class="item-details">
+                        <p class="item-name">Chunky Knit Sweater</p>
+                        <p class="item-meta">Size: M</p>
+                        <div class="qty-picker">
+                            <span>-</span> 1 <span>+</span>
+                        </div>
+                    </div>
+                    <div class="item-price">$55</div>
+                </div>
+                <div class="cart-item">
+                    <img src="https://images.unsplash.com/photo-1588359348347-9bc6cbbb689e?w=100" alt="Blouse">
+                    <div class="item-details">
+                        <p class="item-name">Mesh Sleeve Blouse</p>
+                        <p class="item-meta">Size: S</p>
+                        <div class="qty-picker">
+                            <span>-</span> 1 <span>+</span>
+                        </div>
+                    </div>
+                    <div class="item-price">$32</div>
+                </div>
+                <div class="cart-item">
+                    <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=100" alt="Jeans">
+                    <div class="item-details">
+                        <p class="item-name">Retro Jeans</p>
+                        <p class="item-meta">Size: S</p>
+                        <div class="qty-picker">
+                            <span>-</span> 1 <span>+</span>
+                        </div>
+                    </div>
+                    <div class="item-price">$70</div>
+                </div>
+                <div class="cart-total">
+                    <div class="promo-row">
+                        <input id="promo-input" type="text" placeholder="Add promo code" class="promo-input">
+                        <button class="promo-btn" id="promo-btn" onclick="validateAndNotify()">Apply</button>
+                    </div>
+                    <div class="cart-summary">
+                        <span>Total</span>
+                        <span>$252</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>SHOP</h3>
+                <ul>
+                    <li><a href="#">Dresses</a></li>
+                    <li><a href="#">Jackets</a></li>
+                    <li><a href="#">Skirts</a></li>
+                    <li><a href="#">Shoes & Bags</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                    <li><a href="sale.html">Sales & Offers</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>INFORMATION</h3>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#">Terms and Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Delivery and Return</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>CUSTOMER SUPPORT</h3>
+                <ul>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Help</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>Designed and developed by: <strong>Bozovic Uros</strong></div>
+            <div class="social-icons">
+                <a href="#">f</a>
+                <a href="#">📷</a>
+                <a href="#">🎵</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

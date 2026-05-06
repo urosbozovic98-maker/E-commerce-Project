@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - BIG SHOPPING CENTAR</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">BIG SHOPPING CENTAR</div>
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="product.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="sale.html" class="sale">Sale!</a></li>
+            </ul>
+            <div class="nav-right">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search">
+                </div>
+                <a href="checkout.html" class="icon" id="cart-icon" onclick="openCart()">🛒</a>
+                <a href="login.html" class="icon">👤</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="breadcrumbs">
+        <a href="home.html">Home</a> > <strong>About</strong>
+    </div>
+
+    <main class="about-page">
+        <h1 class="main-title">About BIG SHOPPING CENTAR</h1>
+        <section class="about-section">
+            <div class="content-wrapper">
+                <div class="text-content">
+                    <h2>Our Story</h2>
+                    <p>Founded in 2024, BIG SHOPPING CENTAR has grown from a small boutique into one of the leading fashion destinations. We believe that fashion is more than just clothing—it's a form of self-expression and confidence.</p>
+                    <p>Our mission is to provide high-quality, stylish, and affordable fashion for everyone. We carefully curate our collections to ensure that every piece meets our standards of quality and design excellence.</p>
+                </div>
+                <div class="image-content">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600" alt="Our Store">
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section values-section">
+            <h2 class="section-title">Our Values</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">✨</div>
+                    <h3>Quality First</h3>
+                    <p>We source only the finest materials and work with trusted manufacturers to ensure every product meets our high standards.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🌍</div>
+                    <h3>Sustainability</h3>
+                    <p>We're committed to reducing our environmental impact through sustainable practices and ethical sourcing.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">❤️</div>
+                    <h3>Customer Love</h3>
+                    <p>Your satisfaction is our priority. We go above and beyond to ensure you have the best shopping experience.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🎨</div>
+                    <h3>Innovation</h3>
+                    <p>We stay ahead of trends and continuously innovate to bring you the latest in fashion and technology.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section team-section">
+            <h2 class="section-title">Meet Our Team</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=300" alt="Team Member">
+                    <h3>John Anderson</h3>
+                    <p class="role">Founder & CEO</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300" alt="Team Member">
+                    <h3>Sarah Mitchell</h3>
+                    <p class="role">Creative Director</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=300" alt="Team Member">
+                    <h3>Michael Chen</h3>
+                    <p class="role">Head of Operations</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300" alt="Team Member">
+                    <h3>Emma Rodriguez</h3>
+                    <p class="role">Marketing Manager</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section stats-section">
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <h3>50,000+</h3>
+                    <p>Happy Customers</p>
+                </div>
+                <div class="stat-box">
+                    <h3>2,000+</h3>
+                    <p>Products Available</p>
+                </div>
+                <div class="stat-box">
+                    <h3>15+</h3>
+                    <p>Countries Worldwide</p>
+                </div>
+                <div class="stat-box">
+                    <h3>24/7</h3>
+                    <p>Customer Support</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section cta-section">
+            <h2>Ready to Shop?</h2>
+            <p>Explore our latest collections and find your perfect style today!</p>
+            <a href="product.html" class="btn btn-primary">Browse Products</a>
+        </section>
+    </main>
+
+    <section class="newsletter">
+        <h2>STAY UP TO DATE ABOUT<br>OUR BEST OFFERS!</h2>
+        <div class="newsletter-form">
+            <input type="email" placeholder="Enter your email address...">
+            <button>Subscribe to Newsletter</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>SHOP</h3>
+                <ul>
+                    <li><a href="#">Dresses</a></li>
+                    <li><a href="#">Jackets</a></li>
+                    <li><a href="#">Skirts</a></li>
+                    <li><a href="#">Shoes & Bags</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                    <li><a href="sale.html">Sales & Offers</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>INFORMATION</h3>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#">Terms and Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Delivery and Return</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>CUSTOMER SUPPORT</h3>
+                <ul>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Help</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>Designed and developed by: <strong>Bozovic Uros</strong></div>
+            <div class="social-icons">
+                <a href="#">f</a>
+                <a href="#">📷</a>
+                <a href="#">🎵</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - BIG SHOPPING CENTAR</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">BIG SHOPPING CENTAR</div>
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="product.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="sale.html" class="sale">Sale!</a></li>
+            </ul>
+            <div class="nav-right">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search">
+                </div>
+                <a href="checkout.html" class="icon" id="cart-icon" onclick="openCart()">🛒</a>
+                <a href="login.html" class="icon">👤</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to BIG SHOPPING CENTAR</h1>
+            <p>Discover the latest trends in fashion and style</p>
+            <div class="hero-buttons">
+                <a href="product.html" class="btn btn-primary">Shop Now</a>
+                <a href="about.html" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+    <section class="featured-categories">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400" alt="Women's Fashion">
+                    <div class="category-info">
+                        <h3>Women's Fashion</h3>
+                        <a href="product.html" class="category-link">Explore →</a>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?w=400" alt="Men's Fashion">
+                    <div class="category-info">
+                        <h3>Men's Fashion</h3>
+                        <a href="product.html" class="category-link">Explore →</a>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400" alt="Accessories">
+                    <div class="category-info">
+                        <h3>Accessories</h3>
+                        <a href="product.html" class="category-link">Explore →</a>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=400" alt="Shoes">
+                    <div class="category-info">
+                        <h3>Shoes & Bags</h3>
+                        <a href="product.html" class="category-link">Explore →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-products">
+        <div class="container">
+            <h2 class="section-title">Trending Now</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <span class="badge">NEW</span>
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400" alt="Product">
+                    <div class="product-info">
+                        <h3>Elegant Blazer</h3>
+                        <p class="price">$95</p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="badge sale-badge">SALE</span>
+                    <img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=400" alt="Product">
+                    <div class="product-info">
+                        <h3>Chunky Knit Sweater</h3>
+                        <p class="price">$55 <span class="old-price">$75</span></p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1578932750294-f5075e85f44a?w=400" alt="Product">
+                    <div class="product-info">
+                        <h3>Belted Coat</h3>
+                        <p class="price">$95</p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="badge">NEW</span>
+                    <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=400" alt="Product">
+                    <div class="product-info">
+                        <h3>Denim Shirt</h3>
+                        <p class="price">$34</p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="view-all-container">
+                <a href="product.html" class="btn btn-primary">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-choose-us">
+        <div class="container">
+            <h2 class="section-title">Why Shop With Us</h2>
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="feature-icon">🚚</div>
+                    <h3>Free Shipping</h3>
+                    <p>On orders over $50</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">↩️</div>
+                    <h3>Easy Returns</h3>
+                    <p>30-day return policy</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Secure Payment</h3>
+                    <p>100% secure transactions</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">💬</div>
+                    <h3>24/7 Support</h3>
+                    <p>Always here to help</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <h2>STAY UP TO DATE ABOUT<br>OUR BEST OFFERS!</h2>
+        <div class="newsletter-form">
+            <input type="email" placeholder="Enter your email address...">
+            <button>Subscribe to Newsletter</button>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>SHOP</h3>
+                <ul>
+                    <li><a href="#">Dresses</a></li>
+                    <li><a href="#">Jackets</a></li>
+                    <li><a href="#">Skirts</a></li>
+                    <li><a href="#">Shoes & Bags</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                    <li><a href="sale.html">Sales & Offers</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>INFORMATION</h3>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#">Terms and Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Delivery and Return</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>CUSTOMER SUPPORT</h3>
+                <ul>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Help</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>Designed and developed by: <strong>Bozovic Uros</strong></div>
+            <div class="social-icons">
+                <a href="#">f</a>
+                <a href="#">📷</a>
+                <a href="#">🎵</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

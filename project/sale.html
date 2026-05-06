@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sale! - BIG SHOPPING CENTAR</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/sale.css">
+</head>
+<body>
+    
+    <header>
+        <nav class="navbar">
+            <div class="logo">BIG SHOPPING CENTAR</div>
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="product.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="sale.html" class="sale">Sale!</a></li>
+            </ul>
+            <div class="nav-right">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search">
+                </div>
+                <a href="checkout.html" class="icon" id="cart-icon" onclick="openCart()">🛒</a>
+                <a href="login.html" class="icon">👤</a>
+            </div>
+        </nav>
+    </header>
+
+    
+    <div class="breadcrumbs">
+        <a href="home.html">Home</a> > <strong>Sale!</strong>
+    </div>
+
+    <section class="sale-hero">
+        <div class="sale-hero-content">
+            <div class="sale-badge-large">SALE</div>
+            <h1>Huge Savings!</h1>
+            <p class="sale-subtitle">Up to 70% OFF on Selected Items</p>
+            <div class="timer-container">
+                <div class="timer-label">Sale Ends In:</div>
+                <div class="countdown-timer">
+                    <div class="timer-box">
+                        <span class="timer-value" id="days">03</span>
+                        <span class="timer-label-small">Days</span>
+                    </div>
+                    <div class="timer-box">
+                        <span class="timer-value" id="hours">14</span>
+                        <span class="timer-label-small">Hours</span>
+                    </div>
+                    <div class="timer-box">
+                        <span class="timer-value" id="minutes">28</span>
+                        <span class="timer-label-small">Minutes</span>
+                    </div>
+                    <div class="timer-box">
+                        <span class="timer-value" id="seconds">45</span>
+                        <span class="timer-label-small">Seconds</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="sale-page">
+        
+        <section class="deals-section">
+            <div class="section-header">
+                <h2>⚡ Flash Deals</h2>
+                <p>Limited quantities - Grab them before they're gone!</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card flash-deal">
+                    <div class="discount-badge">-60%</div>
+                    <div class="limited-badge">Only 3 left!</div>
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400" alt="Blazer">
+                    <div class="product-info">
+                        <h3>Elegant Blazer</h3>
+                        <div class="price-row">
+                            <span class="sale-price">$38</span>
+                            <span class="original-price">$95</span>
+                            <span class="save-amount">Save $57</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card flash-deal">
+                    <div class="discount-badge">-55%</div>
+                    <div class="limited-badge">Only 5 left!</div>
+                    <img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=400" alt="Sweater">
+                    <div class="product-info">
+                        <h3>Chunky Knit Sweater</h3>
+                        <div class="price-row">
+                            <span class="sale-price">$34</span>
+                            <span class="original-price">$75</span>
+                            <span class="save-amount">Save $41</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card flash-deal">
+                    <div class="discount-badge">-50%</div>
+                    <div class="limited-badge">Only 2 left!</div>
+                    <img src="https://images.unsplash.com/photo-1578932750294-f5075e85f44a?w=400" alt="Coat">
+                    <div class="product-info">
+                        <h3>Belted Coat</h3>
+                        <div class="price-row">
+                            <span class="sale-price">$48</span>
+                            <span class="original-price">$95</span>
+                            <span class="save-amount">Save $47</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card flash-deal">
+                    <div class="discount-badge">-70%</div>
+                    <div class="limited-badge">Only 1 left!</div>
+                    <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400" alt="Jeans">
+                    <div class="product-info">
+                        <h3>Retro Jeans</h3>
+                        <div class="price-row">
+                            <span class="sale-price">$21</span>
+                            <span class="original-price">$70</span>
+                            <span class="save-amount">Save $49</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>  
+        <section class="deals-section">
+            <div class="section-header">
+                <h2>🔥 Best Sellers on Sale</h2>
+                <p>Customer favorites at incredible prices</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="discount-badge">-40%</div>
+                    <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=400" alt="Shirt">
+                    <div class="product-info">
+                        <h3>Denim Shirt</h3>
+                        <div class="price-row">
+                            <span class="sale-price">$20</span>
+                            <span class="original-price">$34</span>
+                            <span class="save-amount">Save $14</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="discount-badge">-35%</div>
+                    <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400" alt="Trousers">
+                    <div class="product-info">
+                        <h3>Elegant Trousers</h3>
+                        <div class="price-row">
+                            <span class="sale-price">$18</span>
+                            <span class="original-price">$28</span>
+                            <span class="save-amount">Save $10</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="discount-badge">-45%</div>
+                    <img src="https://images.unsplash.com/photo-1588359348347-9bc6cbbb689e?w=400" alt="Blouse">
+                    <div class="product-info">
+                        <h3>Mesh Sleeve Blouse</h3>
+                        <div class="price-row">
+                            <span class="sale-price">$18</span>
+                            <span class="original-price">$32</span>
+                            <span class="save-amount">Save $14</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="discount-badge">-30%</div>
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400" alt="Trousers">
+                    <div class="product-info">
+                        <h3>High Waist Trousers</h3>
+                        <div class="price-row">
+                            <span class="sale-price">$21</span>
+                            <span class="original-price">$30</span>
+                            <span class="save-amount">Save $9</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="deals-section clearance-section">
+            <div class="section-header">
+                <h2>🎯 Final Clearance</h2>
+                <p>Last chance to grab these deals - Limited stock!</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="discount-badge clearance">-65%</div>
+                    <div class="clearance-label">Final Sale</div>
+                    <img src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=400" alt="Coat">
+                    <div class="product-info">
+                        <h3>Midi Coat</h3>
+                        <div class="price-row">
+                            <span class="sale-price">$37</span>
+                            <span class="original-price">$105</span>
+                            <span class="save-amount">Save $68</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="discount-badge clearance">-58%</div>
+                    <div class="clearance-label">Final Sale</div>
+                    <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=400" alt="Trousers">
+                    <div class="product-info">
+                        <h3>A-line Trousers</h3>
+                        <div class="price-row">
+                            <span class="sale-price">$30</span>
+                            <span class="original-price">$72</span>
+                            <span class="save-amount">Save $42</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="discount-badge clearance">-62%</div>
+                    <div class="clearance-label">Final Sale</div>
+                    <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=400" alt="Blazer">
+                    <div class="product-info">
+                        <h3>Wool Blazer</h3>
+                        <div class="price-row">
+                            <span class="sale-price">$21</span>
+                            <span class="original-price">$55</span>
+                            <span class="save-amount">Save $34</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="discount-badge clearance">-55%</div>
+                    <div class="clearance-label">Final Sale</div>
+                    <img src="https://images.unsplash.com/photo-1600091166971-7f9faad6c1e2?w=400" alt="Vest">
+                    <div class="product-info">
+                        <h3>Knit Sweater Vest</h3>
+                        <div class="price-row">
+                            <span class="sale-price">$27</span>
+                            <span class="original-price">$60</span>
+                            <span class="save-amount">Save $33</span>
+                        </div>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="sale-info-section">
+            <div class="info-box">
+                <div class="info-icon">🚚</div>
+                <h3>Free Shipping</h3>
+                <p>On all sale items over $30</p>
+            </div>
+            <div class="info-box">
+                <div class="info-icon">↩️</div>
+                <h3>Easy Returns</h3>
+                <p>30-day return policy applies</p>
+            </div>
+            <div class="info-box">
+                <div class="info-icon">🏷️</div>
+                <h3>Extra 10% OFF</h3>
+                <p>Use code: SAVE10 at checkout</p>
+            </div>
+            <div class="info-box">
+                <div class="info-icon">⏰</div>
+                <h3>Limited Time</h3>
+                <p>Sale ends in 3 days</p>
+            </div>
+        </section>
+    </main>
+    <section class="newsletter">
+        <h2>STAY UP TO DATE ABOUT<br>OUR BEST OFFERS!</h2>
+        <div class="newsletter-form">
+            <input type="email" placeholder="Enter your email address...">
+            <button>Subscribe to Newsletter</button>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>SHOP</h3>
+                <ul>
+                    <li><a href="#">Dresses</a></li>
+                    <li><a href="#">Jackets</a></li>
+                    <li><a href="#">Skirts</a></li>
+                    <li><a href="#">Shoes & Bags</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                    <li><a href="sale.html">Sales & Offers</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>INFORMATION</h3>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#">Terms and Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Delivery and Return</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>CUSTOMER SUPPORT</h3>
+                <ul>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Help</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>Designed and developed by: <strong>Bozovic Uros</strong></div>
+            <div class="social-icons">
+                <a href="#">f</a>
+                <a href="#">📷</a>
+                <a href="#">🎵</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
